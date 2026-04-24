@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="info" class="org.gowtham.model.Birthday"></bean>
+
+    <bean id="student" class="org.gowtham.model.Student" >
+        <constructor-arg type="String" value="Gowtham"></constructor-arg>
+        <constructor-arg type="String" value="7376211EI109"></constructor-arg>
+    </bean>
+
+</beans>

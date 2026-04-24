@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="employee1" class="org.gowtham.Employee" autowire="byName">
+        <property name="name" value="Gowtham"/>
+<!--        <property name="computer" ref="desktop1"/>-->
+    </bean>
+
+    <bean id="computer" class="org.gowtham.Laptop" primary="true">
+
+    </bean>
+    <bean id="desktop1" class="org.gowtham.Desktop">
+
+    </bean>
+
+</beans>

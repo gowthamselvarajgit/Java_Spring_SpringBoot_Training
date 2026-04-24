@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="baseReport" class="org.gowtham.ReportService" abstract="true">
+        <property name="header" value="COMPANY CONFIDENTIAL"/>
+        <property name="footer" value="Copyright 2024 - Internal Use Only"/>
+    </bean>
+
+    <bean id="salesReport" parent="baseReport">
+        <property name="reportName" value="This is the Report for 2025 Sales"/>
+    </bean>
+
+    <bean id="hrReport" parent="baseReport">
+        <property name="header" value="HR Report 2025"/>
+        <property name="reportName" value= "This is the Report for 2025 HR"/>
+    </bean>
+
+
+</beans>

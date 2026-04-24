@@ -1,0 +1,125 @@
+SET SERVEROUTPUT ON;
+--
+--DECLARE
+--num1 INTEGER;
+--num2 INTEGER;
+--addition INTEGER;
+--substraction INTEGER;
+--multiply INTEGER;
+--division INTEGER;
+--
+--BEGIN
+--num1:= &Number1;
+--num2:= &Number2;
+--addition:=num1 + num2;
+--substraction:=num1 - num2;
+--multiply:=num1 * num2;
+--division:=num1 / num2;
+--dbms_output.put_line(' First value : ' || num1);
+--dbms_output.put_line(' Second Value: ' || num2);
+--dbms_output.put_line(' Addition: ' || addition);
+--dbms_output.put_line('Substraction: ' || substraction);
+--dbms_output.put_line('Multiplication: ' || multiply);
+--dbms_output.put_line('Division: ' || division);
+--END;
+
+--DECLARE
+--num1 INTEGER;
+--BEGIN
+--num1:=&Enter_Value;
+--IF(num1 > 100) THEN
+--    dbms_output.put_line( ' Greater Than 100 ' );
+--ELSIF(num1 < 100) THEN 
+--    dbms_output.put_line( ' Less Than 100 ' );
+--ELSE 
+--    dbms_output.put_line( ' Equal to 100 ' );
+--    
+--END IF;
+--
+--END;
+
+--DECLARE
+--age INTEGER;
+--BEGIN
+--age:=&Enter_Age;
+--IF(age >= 18) THEN
+--    dbms_output.put_line('You are eligible to vote');
+--ELSE
+--    dbms_output.put_line('Sorry not eligible to vote');
+--END IF;
+--END;
+
+--DECLARE
+--marks INTEGER;
+--BEGIN
+--marks:=&Enter_Mark;
+--IF(marks >= 70) THEN
+--    dbms_output.put_line('A Grade');
+--ELSIF(marks >= 50) THEN
+--    dbms_output.put_line('B Grade');
+--ELSIF(marks >= 30) THEN
+--    dbms_output.put_line('C Grade');
+--ELSE
+--    dbms_output.put_line('D Grade and Reattempt');
+--END IF;
+--END;
+
+
+--DECLARE
+--marks INTEGER;
+--BEGIN
+--marks:=&Enter_Mark;
+--IF(marks >= 70 AND marks <= 100) THEN
+--    dbms_output.put_line('A Grade');
+--ELSIF(marks >= 50 AND marks< 70) THEN
+--    dbms_output.put_line('B Grade');
+--ELSIF(marks >= 30 AND marks < 20) THEN
+--    dbms_output.put_line('C Grade');
+--ELSE
+--    dbms_output.put_line('D Grade and Reattempt');
+--END IF;
+--END;
+
+--DECLARE
+--number1 INTEGER;
+--number2 INTEGER;
+--number3 INTEGER;
+--BEGIN
+--number1:=&Number1;
+--number2:=&Number2;
+--number3:=&Number3;
+--
+--IF(number1 > number2 AND number1 > number3) THEN
+--    dbms_output.put_line('Number1 is Greater');
+--ELSIF(number2 > number3 AND number2 > number1) THEN
+--    dbms_output.put_line('Number2 is Greater');
+--ELSE
+--    dbms_output.put_line('Number3 is Greater');
+--END IF;
+--
+--END;
+
+-- DECLARE
+-- number1 INTEGER;
+-- number2 INTEGER;
+-- number3 INTEGER;
+-- number4 INTEGER;
+-- BEGIN
+-- number1:=&Number1;
+-- number2:=&Number2;
+-- number3:=&Number3;
+-- number4:=&Number4;
+
+-- IF(number1 > number2 AND number1 > number3 AND number1 > number4) THEN
+--     dbms_output.put_line('Number1 is Greater');
+-- ELSIF(number2 > number3 AND number2 > number4) THEN
+--     dbms_output.put_line('Number2 is Greater');
+-- ELSIF(number3 > number4) THEN
+--     dbms_output.put_line('Number3 is Greater');
+-- ELSE
+--     dbms_output.put_line('Number4 is Greater');
+-- END IF;
+
+-- END;
+
+DECLARE

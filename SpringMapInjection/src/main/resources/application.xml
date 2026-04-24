@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="studentScore1" class="org.gowtham.StudentSubjectScore">
+        <property name="name" value="Gowtham"/>
+        <property name="subjectScore">
+            <map>
+                <entry key="English" value="99" />
+                <entry key="Tamil" value="100"/>
+                <entry key="Maths" value="100"/>
+                <entry key="Science" value="99"/>
+                <entry key="Social" value="95"/>
+            </map>
+        </property>
+    </bean>
+
+</beans>

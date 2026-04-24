@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="st1" class="org.gowtham.Student" autowire="byName">
+<!--        <property name="name" value="Gowtham Selvaraj"/>-->
+<!--        <property name="age" value="19"/>-->
+<!--        <property name="teacher" ref="teacher1" />-->
+<!--        <property name="writerVar" ref="pen1"/>-->
+
+    </bean>
+    <bean id="st2" class="org.gowtham.Student" autowire="byName">
+<!--        <property name="name" value="Mahima Pranavi"/>-->
+<!--        <property name="age" value="80"/>-->
+<!--        <property name="teacher" ref="teacher1"/>-->
+<!--        <property name="writerVar" ref="pencil1"/>-->
+    </bean>
+
+
+    <bean id="teacher1" class="org.gowtham.Teacher"></bean>
+
+    <bean id="writerVar" class="org.gowtham.Pen">
+
+    </bean>
+    <bean id="pencil1" class="org.gowtham.Pencil">
+
+    </bean>
+
+</beans>

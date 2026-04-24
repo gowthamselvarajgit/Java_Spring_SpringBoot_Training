@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="emp1" class="org.gowtham.Employee">
+        <property name="name" value="Gowtham Selvaraj"/>
+        <property name="employeeNumber" value="2460502"/>
+        <property name="mobileNumber" value="9345441411"/>
+        <property name="computer" ref="lap1"/>
+    </bean>
+
+    <bean id="lap1" class="org.gowtham.Laptop">
+        <property name="device" value="Laptop"/>
+    </bean>
+    <bean id="desk1" class="org.gowtham.Desktop">
+        <property name="device" value="Desktop"/>
+    </bean>
+
+</beans>

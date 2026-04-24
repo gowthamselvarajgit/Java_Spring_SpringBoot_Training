@@ -1,0 +1,12 @@
+2025-12-05 11:47:14,860 - org.gowtham.Log4jLearn - [process] - (TRACE) -FROM THE TRACE METHOD -
+2025-12-05 11:47:14,864 - org.gowtham.Log4jLearn - [process] - (DEBUG) -FROM THE DEBUG METHOD -
+2025-12-05 11:47:14,864 - org.gowtham.Log4jLearn - [process] - (INFO) -FROM THE INFO METHOD -
+2025-12-05 11:47:14,864 - org.gowtham.Log4jLearn - [process] - (WARN) -FROM THE WARN METHOD -
+2025-12-05 11:47:14,865 - org.gowtham.Log4jLearn - [process] - (ERROR) -FROM THE ERROR METHOD -
+2025-12-05 11:47:14,866 - org.gowtham.Log4jLearn - [process] - (FATAL) -FROM THE FATAL METHOD -
+2025-12-23 14:42:04,347 - org.gowtham.Log4jLearn - [process] - (TRACE) -FROM THE TRACE METHOD -
+2025-12-23 14:42:04,351 - org.gowtham.Log4jLearn - [process] - (DEBUG) -FROM THE DEBUG METHOD -
+2025-12-23 14:42:04,352 - org.gowtham.Log4jLearn - [process] - (INFO) -FROM THE INFO METHOD -
+2025-12-23 14:42:04,352 - org.gowtham.Log4jLearn - [process] - (WARN) -FROM THE WARN METHOD -
+2025-12-23 14:42:04,352 - org.gowtham.Log4jLearn - [process] - (ERROR) -FROM THE ERROR METHOD -
+2025-12-23 14:42:04,354 - org.gowtham.Log4jLearn - [process] - (FATAL) -FROM THE FATAL METHOD -

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="teacher1" class="org.gowtham.Teacher">
+        <property name="name" value="Kanchana"/>
+        <property name="studentMobileNumber">
+            <set>
+                <value>9345441411</value>
+                <value>9344677805</value>
+                <value>9976510228</value>
+                <value>7448520704</value>
+                <value>9488954026</value>
+                <value>9344677805</value>
+<!--                The Last Number is a duplicate Number so it won't be Repeated twice when it is inserted into set because set allows only unique value -->
+            </set>
+        </property>
+    </bean>
+
+</beans>
